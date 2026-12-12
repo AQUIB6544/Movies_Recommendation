@@ -4,7 +4,7 @@ import streamlit as st
 # ==============================================================================
 # CONFIGURATION
 # ==============================================================================
-API_BASE = "https://movies-recommendation-qbfv.onrender.com/docs" or "http://127.0.0.1:8000"
+API_BASE = "https://movies-recommendation-qbfv.onrender.com"
 TMDB_IMG = "https://image.tmdb.org/t/p/w500"
 
 st.set_page_config(
