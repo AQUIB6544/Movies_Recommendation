@@ -21,6 +21,12 @@ This project recommends movies based on plot similarity and genre. It processes 
 - **Frontend:** Streamlit, Requests
 - **External API:** The Movie Database (TMDB) API
 
+## Website images
+<div align="center">
+  <img src="Movie.png" alt="Mohd Aquib" width="100%" />
+</div>
+
+
 ## Project Structure
 
 ```text
@@ -31,3 +37,6 @@ This project recommends movies based on plot similarity and genre. It processes 
 ├── runtime.txt           # Python runtime version (3.11.9)
 ├── movies_metadata.csv   # Raw dataset
 └── *.pkl                 # Saved model artifacts (df.pkl, indices.pkl, tfidf.pkl, tfidf_matrix.pkl)
+
+
+
