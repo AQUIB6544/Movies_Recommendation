@@ -25,8 +25,15 @@ This project recommends movies based on plot similarity and genre. It processes 
 <div align="center">
   <img src="Movie.png" alt="Mohd Aquib" width="100%" />
 </div>
-
-
+<div align="center">
+  <img src="Movie2.png" alt="Mohd Aquib" width="100%" />
+</div>
+<div align="center">
+  <img src="Movie3.png" alt="Mohd Aquib" width="100%" />
+</div>
+<div align="center">
+  <img src="Movie4.png" alt="Mohd Aquib" width="100%" />
+</div>
 ## Project Structure
 
 ```text
